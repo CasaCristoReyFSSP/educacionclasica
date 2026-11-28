@@ -37,13 +37,13 @@
 
   /* Encabezado */
   header{position:sticky;top:0;z-index:10;background:rgba(252,251,248,.97);border-bottom:1px solid var(--plata)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;max-width:1320px;gap:24px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
   .marca img{height:50px;width:auto}
-  .marca span{font-family:"Cinzel",serif;letter-spacing:.18em;font-size:1.05rem;color:var(--marino)}
+  .marca span{white-space:nowrap;font-family:"Cinzel",serif;letter-spacing:.18em;font-size:1.05rem;color:var(--marino)}
   .marca span b{font-weight:400;color:var(--rojo)}
-  .menu{display:flex;gap:18px;list-style:none}
-  .menu a{font-family:"Cinzel",serif;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem;text-decoration:none;color:var(--marino)}
+  .menu{display:flex;gap:16px;list-style:none}
+  .menu a{white-space:nowrap;font-family:"Cinzel",serif;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem;text-decoration:none;color:var(--marino)}
   .menu a:hover{color:var(--loreto)}
   .toggle{display:none;background:none;border:0;font-size:1.8rem;color:var(--marino);cursor:pointer}
 
@@ -94,7 +94,7 @@
   footer a{color:var(--celeste)}
   .legal{border-top:1px solid #2d3557;margin-top:34px;padding-top:18px;text-align:center;font-size:.85rem}
 
-  @media (max-width:1180px){
+  @media (max-width:1280px){
     .toggle{display:block}
     .menu{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--vitela);border-bottom:1px solid var(--plata)}
     .menu.abierto{display:flex}
