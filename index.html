@@ -39,7 +39,7 @@
   header{position:sticky;top:0;z-index:10;background:rgba(252,251,248,.97);border-bottom:1px solid var(--plata)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
   .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .marca img{height:48px;width:auto}
+  .marca img{height:50px;width:auto}
   .marca span{font-family:"Cinzel",serif;letter-spacing:.18em;font-size:1.05rem;color:var(--marino)}
   .marca span b{font-weight:400;color:var(--rojo)}
   .menu{display:flex;gap:18px;list-style:none}
@@ -55,13 +55,15 @@
 
   /* Portada */
   .hero{padding:64px 0 84px;text-align:center;background:linear-gradient(180deg,var(--cielo),var(--vitela) 70%)}
-  .hero .logo{width:min(380px,78vw);height:auto;display:block;margin:0 auto 10px}
+  .hero .logo{width:min(420px,80vw);height:auto;display:block;margin:0 auto 10px}
   .hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .sub{font-family:"Cinzel",serif;letter-spacing:.3em;text-transform:uppercase;color:var(--pizarra);font-size:.82rem}
+  .sub{font-family:"Cinzel",serif;letter-spacing:.32em;text-transform:uppercase;color:var(--marino);font-size:1rem;margin-top:18px}
   .lema{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.75rem;color:var(--loreto);margin-top:14px}
   .hero .frase{max-width:680px;margin:0 auto 2em;font-size:1.15rem;color:var(--pizarra)}
   .acciones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 
+  .video{position:relative;max-width:860px;margin:0 auto;aspect-ratio:16/9;background:var(--marino);border:1px solid var(--plata)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .cierre{text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;color:var(--loreto);margin-top:10px;line-height:1.4}
 
   /* Pilares */
@@ -92,7 +94,7 @@
   footer a{color:var(--celeste)}
   .legal{border-top:1px solid #2d3557;margin-top:34px;padding-top:18px;text-align:center;font-size:.85rem}
 
-  @media (max-width:1020px){
+  @media (max-width:1180px){
     .toggle{display:block}
     .menu{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--vitela);border-bottom:1px solid var(--plata)}
     .menu.abierto{display:flex}
@@ -119,6 +121,7 @@
     <ul class="menu" onclick="this.classList.remove('abierto')">
       <li><a href="#nosotros">Sobre nosotros</a></li>
       <li><a href="#modelo">Modelo educativo</a></li>
+      <li><a href="#liturgia">Liturgia</a></li>
       <li><a href="#niveles">Niveles</a></li>
       <li><a href="#admisiones">Admisiones</a></li>
       <li><a href="#vida">Vida escolar</a></li>
@@ -134,13 +137,21 @@
     <h1>Sedes Sapientiae · Colegio híbrido</h1>
     <img class="logo" src="logo.png" alt="Sedes Sapientiae, colegio híbrido">
     <p class="sub">Colegio híbrido · Guadalajara</p>
-    <p class="lema">Contemplare pulchritudinem veritatis</p>
     <div class="filete"><span>✦</span></div>
     <p class="frase">En Sedes Sapientiae educamos para la verdad, formamos para la virtud y acompañamos a las familias en su misión de conducir a sus hijos hacia Dios.</p>
     <div class="acciones">
       <a class="btn" href="#nosotros">Sobre nosotros</a>
       <a class="btn linea" href="#modelo">Modelo educativo</a>
     </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="velado" id="video" style="padding:64px 0">
+  <div class="wrap centro">
+    <p class="eyebrow">Conócenos</p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-LOd_denvKk" title="Video de Sedes Sapientiae" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <p style="margin-top:14px;font-size:.95rem"><a href="https://youtu.be/-LOd_denvKk" target="_blank" rel="noopener">Ver en YouTube</a></p>
   </div>
 </section>
 
@@ -187,7 +198,23 @@
   </div>
 </section>
 
-<section id="niveles">
+<!-- EDUCACIÓN Y LITURGIA (borrador para revisión) -->
+<section id="liturgia">
+  <div class="wrap texto">
+    <p class="eyebrow">Educación y liturgia</p>
+    <h2>La liturgia, escuela de la fe</h2>
+    <p>La educación católica no se reduce al aula. El alma del niño se forma también —y de manera privilegiada— en la sagrada liturgia, donde la Iglesia ora, enseña y adora. En ella la verdad se aprende rezándola, la belleza conduce a Dios y la vida entera se ordena hacia su fin último.</p>
+    <p>Por eso en Sedes Sapientiae la vida litúrgica no es un complemento de la formación, sino su corazón. Los alumnos aprenden a conocer y a amar los ritos, los tiempos del año litúrgico, el canto sagrado y las oraciones de la Iglesia, para participar en ellos con inteligencia, reverencia y amor. Así la fe que estudian en clase se vuelve oración, y la oración se vuelve vida.</p>
+
+    <h3>La Misa tradicional, un tesoro para toda la Iglesia</h3>
+    <p>Como apostolado de la Fraternidad Sacerdotal San Pedro, nuestra comunidad vive alrededor de la Misa tradicional en latín, celebrada según los libros litúrgicos de 1962. En ella se conserva una herencia de siglos: el silencio que dispone al misterio, la lengua sagrada que une a la Iglesia de todos los tiempos, el canto gregoriano y la orientación de toda la acción hacia el Sacrificio de Cristo.</p>
+    <p>Esta liturgia no pertenece a un grupo ni a una época: es un tesoro de toda la Iglesia. Como escribió el papa Benedicto XVI, lo que para las generaciones anteriores era sagrado, «también para nosotros permanece sagrado y grande».</p>
+    <p>Para nuestros alumnos, crecer junto al altar es aprender, desde pequeños, que Dios es primero, y descubrir en la belleza del culto el camino hacia la verdad.</p>
+    <p style="margin-top:28px"><a class="btn linea" href="https://misaenlatin.mx" target="_blank" rel="noopener">Horarios de Misa en misaenlatin.mx</a></p>
+  </div>
+</section>
+
+<section class="velado" id="niveles">
   <div class="wrap">
     <p class="eyebrow">Niveles</p>
     <h2>Niveles</h2>
@@ -195,7 +222,7 @@
   </div>
 </section>
 
-<section class="velado" id="admisiones">
+<section id="admisiones">
   <div class="wrap">
     <p class="eyebrow">Admisiones</p>
     <h2>Admisiones</h2>
@@ -203,7 +230,7 @@
   </div>
 </section>
 
-<section id="vida">
+<section class="velado" id="vida">
   <div class="wrap">
     <p class="eyebrow">Vida escolar</p>
     <h2>Vida escolar</h2>
@@ -211,7 +238,7 @@
   </div>
 </section>
 
-<section class="velado" id="familias">
+<section id="familias">
   <div class="wrap">
     <p class="eyebrow">Familias</p>
     <h2>Familias</h2>
@@ -219,7 +246,7 @@
   </div>
 </section>
 
-<section id="contacto">
+<section class="velado" id="contacto">
   <div class="wrap">
     <p class="eyebrow">Contacto</p>
     <h2>Contacto</h2>
@@ -227,7 +254,7 @@
   </div>
 </section>
 
-<section class="velado" id="donativo">
+<section id="donativo">
   <div class="wrap">
     <p class="eyebrow">Donativo</p>
     <h2>Donativo</h2>
@@ -249,7 +276,7 @@
   <div class="wrap">
     <div class="pie">
       <div>
-        <p class="lema">Contemplare pulchritudinem veritatis</p>
+        <img src="logo-blanco.png" alt="Sedes Sapientiae · Contemplare pulchritudinem veritatis" style="width:min(300px,80%);height:auto;margin-bottom:16px">
         <p>Sedes Sapientiae · Colegio híbrido · Guadalajara<br>Apostolado de la Fraternidad Sacerdotal San Pedro (FSSP)</p>
       </div>
       <div>
